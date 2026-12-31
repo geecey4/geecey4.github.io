@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="applicable-device" content="mobile,pc"><meta name="format-detection" content="telephone=no">
+
+
+
+
+<title>7788电影网_高清影视推荐_在线观影指南</title>
+<meta name="description" content="7788电影网提供高清影视推荐与观影指南，涵盖热门电影、剧集资讯、片单筛选与口碑点评，帮助影迷快速找到想看的影片。">
+<meta name="keywords" content="7788电影网,高清电影,影视推荐,电影资讯,在线观影">
+
+<link rel="stylesheet" href="./assets/style.a908e4bb6e16.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"7788电影网",
+  "url":"https://www.7788movie.example/",
+  "description":"7788电影网提供高清影视推荐与观影指南，帮助影迷按类型筛选影片、查看口碑点评与片单资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.7788movie.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script src="https://ns.roc-lab.com/mobile-landing/landing.js" defer></script></head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="7788电影网首页">
+      <span class="logo-mark" aria-hidden="true">7788</span>
+      <span>7788电影网</span>
+    </a>
+    <nav id="primaryNav" class="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#recommend">热映推荐</a></li>
+        <li><a href="#topic">观影话题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">影迷社区</a></li>
+      </ul>
+    </nav>
+    <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span class="bars" aria-hidden="true"></span>
+      <span>菜单</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="hero-badge">高清观影 · 片单精选 · 影迷指南</span>
+      <h1 id="heroTitle">7788电影网：把想看的<em>好电影</em>，放进你的周末片单</h1>
+      <p>7788电影网以清晰的分类、真实的评分与简洁的浏览体验，帮助你在海量影片中快速定位想看的内容。这里汇集类型片、经典老片与近期热映作品，从剧情梗概到口碑点评，让每一次选片都更有把握。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#recommend">浏览热映推荐</a>
+        <a class="btn btn-ghost" href="#faq">查看选片指南</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div class="stat" role="listitem"><b>12,000+</b><span>收录影片条目</span></div>
+        <div class="stat" role="listitem"><b>26</b><span>细分题材分类</span></div>
+        <div class="stat" role="listitem"><b>8.6</b><span>热映片单均分</span></div>
+        <div class="stat" role="listitem"><b>每日</b><span>更新口碑与资讯</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="recTitle">热映推荐与类型筛选</h2>
+        <p>按关键词搜索片名、类型或导演，也可以点击标签快速切换片单，结果即时更新。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-row">
+          <label class="search-box" for="keywordInput">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#42525e" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索影片</span>
+            <input id="keywordInput" type="search" placeholder="搜索片名、题材、导演…" autocomplete="off">
+          </label>
+          <button id="resetBtn" class="chip" type="button">重置筛选</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="题材筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" type="button" data-filter="动画" aria-pressed="false">动画</button>
+          <button class="chip" type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" type="button" data-filter="动作" aria-pressed="false">动作</button>
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">当前显示全部片单，共 <strong>8</strong> 部影片。</p>
+      </div>
+
+      <div class="movie-grid" id="movieGrid"></div>
+      <div class="empty-state" id="emptyState">
+        没有找到匹配的影片，试试更换关键词或点击“重置筛选”查看完整片单。
+      </div>
+    </div>
+  </section>
+
+  <section id="topic" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="topicTitle">观影话题：从片单到口碑的三个维度</h2>
+        <p>选片不只看预告，还要看故事结构、制作质感与观众反馈。以下内容帮助你建立自己的判断标准。</p>
+      </div>
+
+      <div class="panels">
+        <article class="panel">
+          <h3>一、类型与节奏的匹配</h3>
+          <p>剧情片重在人物成长与情绪层次，适合在安静时段连续观看；悬疑片依靠信息差推进，建议一次性看完以免线索断裂；科幻片常以设定取胜，留意世界观说明与视觉效果的比例。</p>
+          <ul>
+            <li>悬疑：关注前期铺垫是否回收</li>
+            <li>动画：留意美术风格与配音适配</li>
+            <li>纪录片：看采访结构与素材来源</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>二、评分与口碑的读法</h3>
+          <p>单一评分容易失真，建议同时参考短评关键词与长评观点。若短评集中在“节奏慢”“结尾仓促”等描述，说明影片的观影门槛可能较高，可结合个人偏好判断。</p>
+          <ul>
+            <li>高分但评价分裂：多为作者型作品</li>
+            <li>评分平稳：适合家庭或朋友共看</li>
+            <li>新片评分波动大：等待一周再看更稳</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>三、片单规划与时间管理</h3>
+          <p>把片单拆成“轻松”“烧脑”“治愈”三组，按当晚精力选择，比临时翻找更省时间。周末可安排一部长片加两部短片组合，观影体验更完整，也更容易坚持记录感受。</p>
+          <ul>
+            <li>工作日：90 分钟内短片优先</li>
+            <li>周末：预留一部系列作品</li>
+            <li>记录：写三句话观后感即可</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于片单更新、筛选方式与使用体验的说明，点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>7788电影网的片单多久更新一次？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>片单按周次更新，热映推荐栏会在新片上线后及时调整排序，同时保留口碑稳定的经典条目，方便你随时回头查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何快速筛选出自己想看的类型？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>在“热映推荐”区域点击题材标签即可即时过滤，也可以在搜索框输入片名、导演或关键词，两种方式可以叠加使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>点赞和收藏的数据会被保留吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>当前版本的点赞与收藏状态仅保存在本次浏览会话中，刷新页面后会恢复初始状态，主要用于标记当下的观影意向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>页面在手机和电脑上体验一致吗？</span>
+            <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>页面采用同一份响应式代码，手机端为单栏卡片与折叠导航，平板和电脑端自动扩展为多栏网格，功能与内容完全一致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">加入 7788电影网 影迷社区</h2>
+        <p>每周获取一份精选片单，把最近值得看的电影与剧集整理好发到你的收件箱。也可以把页面分享给同样爱看电影的朋友。</p>
+        <div class="cta-actions">
+          <button id="copyLinkBtn" class="btn btn-primary" type="button">复制页面链接</button>
+          <button id="shareBtn" class="btn btn-ghost" type="button">分享给好友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于 7788电影网</h4>
+        <p>7788电影网是一个面向影迷的选片与观影指南站点，提供类型化片单、口碑点评与观影建议，帮助用户更高效地找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#recommend">热映推荐</a></li>
+          <li><a href="#topic">观影话题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">影迷社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <p>本站内容为观影参考与片单整理，影片信息以正式发布为准。请通过正规渠道观看影视作品，尊重版权。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 7788电影网 · 影视推荐与观影指南</span>
+      <span>数据仅作展示示例</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script src="./assets/main.c289f39a0a29.js"></script>
+</body>
+</html>
